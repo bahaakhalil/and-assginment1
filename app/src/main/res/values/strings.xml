@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Fragments Hub</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="button_continue">Continue</string>
+    <string name="button_finish">Finish</string>
+    <string name="basic_info">Basic Info</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_email">Email</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="welcome">Welcome,</string>
+    <string name="confirm_agreement">I confirm I have read and agree to use the app.</string>
+    <string name="enter_name_toast">Please enter your name</string>
+
+    <!-- Fragment 2 -->
+    <string name="fragment2_title">Tell us about yourself</string>
+    <string name="fragment2_subtitle">We need a few details to get you started.</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_other">Prefer not to say</string>
+
+    <!-- Validation errors -->
+    <string name="error_name_required">Please enter your name</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+    <string name="error_gender_required">Please select a gender</string>
+
+    <!-- Fragment 3 -->
+    <string name="fragment3_title">Review your info</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="checkbox_confirm">I confirm I have read and agree to use the app.</string>
+
+</resources>
